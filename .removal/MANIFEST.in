@@ -1,0 +1,3 @@
+include tellit/py-logo.png
+include tellit/example_notification_sound.wav
+recursive-include tellit/os_notifiers/binaries *
